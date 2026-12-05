@@ -1,0 +1,21 @@
+
+[
+    {
+        "id": 1,
+        "name": "Suhana",
+        "course": "DevOps",
+        "status": "Completed"
+    },
+    {
+        "id": 2,
+        "name": "Rahul",
+        "course": "Python",
+        "status": "In Progress"
+    },
+    {
+        "id": 3,
+        "name": "Priya",
+        "course": "Flask",
+        "status": "Completed"
+    }
+]
